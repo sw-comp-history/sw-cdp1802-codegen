@@ -1,0 +1,14 @@
+[package]
+name = "sw-cdp1802-codegen"
+version = "0.1.0"
+edition = "2024"
+description = "RCA CDP1802 Codegen: lowering TIR to instructions"
+license = "MIT"
+
+[dependencies]
+sw-isa-core = { path = "../../sw-langtools/sw-isa-core" }
+sw-target-core = { path = "../../sw-langtools/sw-target-core" }
+sw-tir = { path = "../../sw-langtools/sw-tir" }
+sw-codegen-core = { path = "../../sw-langtools/sw-codegen-core" }
+sw-cdp1802-isa = { path = "../sw-cdp1802-isa" }
+sw-cdp1802-target = { path = "../sw-cdp1802-target" }
